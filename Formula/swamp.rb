@@ -1,27 +1,27 @@
 class Swamp < Formula
   desc "AI Native Automation CLI"
   homepage "https://swamp.club"
-  version "20261209.131329.0-sha.fc0d3b8b"
+  version "20261209.132459.0-sha.16ee5007"
 
   on_macos do
     on_intel do
       url "https://artifacts.swamp-club.com/swamp/#{version}/binary/darwin/x86_64/swamp-#{version}-binary-darwin-x86_64.tar.gz"
-      sha256 "1360fe870fb10a783c68be7220053e0d0b93f2b59316d3f21a037abc3b6452db"
+      sha256 "7f6facaa3a7cad61752cd3ca0485e3568d33fcc7c4ed450f51a815bb1717586a"
     end
     on_arm do
       url "https://artifacts.swamp-club.com/swamp/#{version}/binary/darwin/aarch64/swamp-#{version}-binary-darwin-aarch64.tar.gz"
-      sha256 "e7a7e594a8d6ae657b6d2c9537282ef658fa5a3cc758816c473a3ce0ac641344"
+      sha256 "32c9d73f353bf01201eb0e5b1dedd9807a83cb58150a368eb9d1e031af52cf7f"
     end
   end
 
   on_linux do
     on_intel do
       url "https://artifacts.swamp-club.com/swamp/#{version}/binary/linux/x86_64/swamp-#{version}-binary-linux-x86_64.tar.gz"
-      sha256 "4b1f0267c46dd686cc0ff6658c7fca2306108886a663f0261d66538c1171bb54"
+      sha256 "a0684c90a75773c8018bf129eeed269ac680fd9cc07a2b9a0184c88e311fafbc"
     end
     on_arm do
       url "https://artifacts.swamp-club.com/swamp/#{version}/binary/linux/aarch64/swamp-#{version}-binary-linux-aarch64.tar.gz"
-      sha256 "0643c5d5a168dc44fc7f67f51a0becc168b1201f65f4d8d0023288dd9ba5d2f9"
+      sha256 "36a427b512d2f231f17c8f4270fa40a1f143ac0085f3a3e68f010fe9dbc86a48"
     end
   end
 
